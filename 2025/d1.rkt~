@@ -1,0 +1,7 @@
+#lang racket/base
+
+ (with-input-from-file "input.txt"
+    (lambda ()
+      (for/sum ([l (in-lines)]
+                 #:when (string-contains? l "m"))
+        1)))

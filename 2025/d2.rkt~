@@ -1,0 +1,7 @@
+#lang racket/base
+
+(with-input-from-file "input-2.txt"
+  (lambda ()
+    (for ([l (in-lines)])
+      )))
+
